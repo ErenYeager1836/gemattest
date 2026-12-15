@@ -1,0 +1,29 @@
+name: Release
+
+# Run from the Actions tab on main after bumping the version and CHANGELOG.
+# `rake release` builds the gem, tags vX.Y.Z, and pushes the gem to
+# RubyGems.org through trusted publishing, with a Sigstore attestation.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  release:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    environment: rubygems
+    permissions:
+      contents: write
+      id-token: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: "3.4"
+          bundler-cache: true
+      - run: bundle exec rake test
+      - uses: rubygems/release-gem@v1

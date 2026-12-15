@@ -1,0 +1,65 @@
+# Publisher identities pinned by gemattest (https://github.com/ErenYeager1836/gemattest).
+# Commit this file next to Gemfile.lock. A gem listed here must keep being
+# published, with a Sigstore attestation, by one of these identities.
+version: 1
+gems:
+  language_server-protocol:
+    identities:
+    - kind: GitHub
+      repository: mtsmfm/language_server-protocol-ruby
+      workflow: publish.yml
+  logger:
+    identities:
+    - kind: GitHub
+      repository: ruby/logger
+      workflow: push_gem.yml
+  net-http:
+    identities:
+    - kind: GitHub
+      repository: ruby/net-http
+      workflow: push_gem.yml
+  net-protocol:
+    identities:
+    - kind: GitHub
+      repository: ruby/net-protocol
+      workflow: push_gem.yml
+  protobug_googleapis_field_behavior_protos:
+    identities:
+    - kind: GitHub
+      repository: segiddins/protobug
+      workflow: release.yml
+  protobug_in_toto_attestation_protos:
+    identities:
+    - kind: GitHub
+      repository: segiddins/protobug
+      workflow: release.yml
+  protobug_sigstore_protos:
+    identities:
+    - kind: GitHub
+      repository: segiddins/protobug
+      workflow: release.yml
+  protobug_well_known_protos:
+    identities:
+    - kind: GitHub
+      repository: segiddins/protobug
+      workflow: release.yml
+  rake:
+    identities:
+    - kind: GitHub
+      repository: ruby/rake
+      workflow: push_gem.yml
+  sigstore:
+    identities:
+    - kind: GitHub
+      repository: sigstore/sigstore-ruby
+      workflow: release.yml
+  timeout:
+    identities:
+    - kind: GitHub
+      repository: ruby/timeout
+      workflow: push_gem.yml
+  uri:
+    identities:
+    - kind: GitHub
+      repository: ruby/uri
+      workflow: push_gem.yml
