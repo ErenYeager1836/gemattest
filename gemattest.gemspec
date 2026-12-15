@@ -14,7 +14,7 @@ Gem::Specification.new do |spec|
   TEXT
   spec.homepage = "https://github.com/ErenYeager1836/gemattest"
   spec.license = "Apache-2.0"
-  spec.required_ruby_version = ">= 3.2"
+  spec.required_ruby_version = ">= 3.3"
   spec.metadata = {
     "homepage_uri" => spec.homepage,
     "source_code_uri" => spec.homepage,
