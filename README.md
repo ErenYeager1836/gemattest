@@ -34,7 +34,7 @@ gem install gemattest
 # or, as a Bundler plugin: bundle plugin install gemattest   (then `bundle attest ...`)
 ```
 
-Requires Ruby 3.2 or later. The only runtime dependency is
+Requires Ruby 3.3 or later (3.2 reached end of life in March 2026). The only runtime dependency is
 [sigstore-ruby](https://github.com/sigstore/sigstore-ruby).
 
 ## Use
